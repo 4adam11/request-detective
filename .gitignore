@@ -1,0 +1,21 @@
+# Private captures: these can contain cookies and tokens
+*.har
+*.curl
+captures/
+cookies.txt
+*.cookies
+.env
+.env.*
+*.local.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
